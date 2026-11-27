@@ -66,6 +66,7 @@ ai_test/
 ├── 議事録.md
 ├── SPEC.md                 # 議事録から生成したシステム仕様書
 ├── system_proposal.pptx    # 自動生成した関係者説明用プレゼン資料
+├── 要件定義書/              # 自動生成した技術仕様書
 ├── backend/                # FastAPI バックエンド & 単体テスト
 └── frontend/               # React + TypeScript フロントエンド（公開画面・管理画面）
 ```
